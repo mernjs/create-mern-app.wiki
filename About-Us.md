@@ -4,7 +4,7 @@ import React from 'react';
 const Example = () => {
 	return (
 	    <h1>
-            Example
+            Example Update
 	    </h1>
 	);
 };

@@ -1,5 +1,13 @@
-Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! 
+```js
+import React from 'react';
 
+const Example = () => {
+	return (
+	    <h1>
+            Example
+	    </h1>
+	);
+};
 
-Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! 
-
+export default Example;
+```

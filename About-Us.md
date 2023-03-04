@@ -1,10 +1,13 @@
-**About Us**
+```js
+import React from 'react';
 
-Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! 
+const Example = () => {
+	return (
+	    <h1>
+            Example
+	    </h1>
+	);
+};
 
-
-Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! 
-
-
-Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! Welcome to the create-mern-app wiki! 
-
+export default Example;
+```

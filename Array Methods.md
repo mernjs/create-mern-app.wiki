@@ -1,7 +1,7 @@
 ## Create custom prototype in javascript 
 ```js  
 const users = [{
-	id: 1,
+    id: 1,
     name: 'Manjusha Kalla',
     phone: '02225429789'
 },
@@ -20,24 +20,24 @@ User.prototype.setUser = function(){
 };
   
 User.prototype.getUser = function(id){
-  let users = [...this.users]
-  const filteredUsers = users.filter((item) => item.id === id);
+    let users = [...this.users]
+    const filteredUsers = users.filter((item) => item.id === id);
 	return filteredUsers
 };
 
 User.prototype.getUsers = function(){
-  return this.users
+    return this.users
 };
 
 User.prototype.addUser = function(data){
 	let users = [...this.users]
-  users.push(data)
+    users.push(data)
 	return this.users = users
 }; 
 
 User.prototype.removeUser = function(id){
 	let users = [...this.users]
-  const filteredUsers = users.filter((item) => item.id !== id);
+    const filteredUsers = users.filter((item) => item.id !== id);
 	return this.users = filteredUsers
 };
     

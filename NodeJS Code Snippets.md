@@ -1,5 +1,3 @@
-Code snippets are small blocks of reusable code that you can add to a code file.
-
 ## Types of Node.JS Middleware
 
 **There are five types of middleware as follows**

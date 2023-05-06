@@ -1,12 +1,15 @@
 ## Super & Super(props)
 
 **Super():** 
+
 This is required when we need to access some variables of its parent class.
 
 **Props:** 
+
 Used for passing data from one component to another. Props data is read-only, which means that data coming from the parent should not be changed by child components.
 
 **Explanation:**
+
 If we want to use `this.props` inside the constructor we need to pass it with the `super()` function. Otherwise, we don’t want to pass props to `super()` because we see `this.props` are available inside the render function
 
 CodeSandbox [example](https://codesandbox.io/s/super-super-props-1tintm?file=/src/MyComponent.js)

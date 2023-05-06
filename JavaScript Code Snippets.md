@@ -137,11 +137,11 @@ The slice and splice array methods might seem similar to each other, but there a
 #### [Slice()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)
 The slice() method can be used to create a copy of an array or return a portion of an array. It is important to note that the slice() method does not alter the original array but instead creates a shallow copy.
 
-** `slice()` method can take 2 arguments: **
+**`slice()` method can take 2 arguments:**
 
-** Argument 1 : ** Required. An integer that specifies where to start the selection (The first element has an index of 0). Use negative numbers to select from the end of an array.
+**Argument 1 :** Required. An integer that specifies where to start the selection (The first element has an index of 0). Use negative numbers to select from the end of an array.
 
-** Argument 2 : ** Optional. An integer that specifies where to end the selection. If omitted, all elements from the start position and to the end of the array will be selected. Use negative numbers to select from the end of an array.
+**Argument 2 :** Optional. An integer that specifies where to end the selection. If omitted, all elements from the start position and to the end of the array will be selected. Use negative numbers to select from the end of an array.
 
 #### Example
 ```js
@@ -163,11 +163,13 @@ console.log(array);
 #### [Splice()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/splice)
 The `splice()` method is used to add or remove elements of an existing array and the return value will be the removed items from the array.
 
-** `splice()` method can take n number of arguments: **
+**`splice()` method can take n number of arguments:**
 
-** Argument 1 : ** Required, Index.
-** Argument 2 : ** Optional, The number of items to be removed. If set to 0, no items will be removed. And if not passed, all item(s) from provided index will be removed.
-** Argument 3 : ** Optional, The new item(s) to be added to the array.
+**Argument 1 :** Required, Index.
+
+**Argument 2 :** Optional, The number of items to be removed. If set to 0, no items will be removed. And if not passed, all item(s) from provided index will be removed.
+
+**Argument 3 :** Optional, The new item(s) to be added to the array.
 
 #### Example
 ```js

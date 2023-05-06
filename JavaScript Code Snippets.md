@@ -208,3 +208,35 @@ console.log(elements.join(''));
 console.log(elements.join('-'));
 // Expected output: "Fire-Air-Water"
 ```
+
+## Export vs Default Export in ES6
+
+**Export**
+
+The `export` allow multiple exports in a single file.
+
+***Example**
+
+```js
+export const MyFunction1 = () => {};
+
+export const MyFunction2 = () => {};
+
+export const MyFunction3 = () => {};
+```
+
+**Export Default**
+
+The `export default` allow only one default export in single file.
+
+***Example**
+
+```js
+const MyFunction1 = () => {};
+
+export default MyFunction1
+
+export const MyFunction2 = () => {};
+
+export const MyFunction3 = () => {};
+```

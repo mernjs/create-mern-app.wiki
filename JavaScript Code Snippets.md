@@ -134,7 +134,7 @@ console.log(data)
 
 The slice and splice array methods might seem similar to each other, but there are a few key differences.
 
-#### [Slice()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)
+**[Slice()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)**
 The slice() method can be used to create a copy of an array or return a portion of an array. It is important to note that the slice() method does not alter the original array but instead creates a shallow copy.
 
 **`slice()` method can take 2 arguments:**
@@ -143,7 +143,7 @@ The slice() method can be used to create a copy of an array or return a portion 
 
 **Argument 2 :** Optional. An integer that specifies where to end the selection. If omitted, all elements from the start position and to the end of the array will be selected. Use negative numbers to select from the end of an array.
 
-#### Example
+**Example**
 ```js
 const array = [1,2,3,4,5];
 
@@ -160,7 +160,7 @@ console.log(array);
 // shows [1,2,3,4,5], original array not altered.
 ```
 
-#### [Splice()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/splice)
+**[Splice()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/splice)**
 The `splice()` method is used to add or remove elements of an existing array and the return value will be the removed items from the array.
 
 **`splice()` method can take n number of arguments:**
@@ -171,7 +171,7 @@ The `splice()` method is used to add or remove elements of an existing array and
 
 **Argument 3 :** Optional, The new item(s) to be added to the array.
 
-#### Example
+**Example**
 ```js
 const array = [1,2,3,4,5];
 

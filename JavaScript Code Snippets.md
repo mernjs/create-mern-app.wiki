@@ -135,6 +135,7 @@ console.log(data)
 The slice and splice array methods might seem similar to each other, but there are a few key differences.
 
 **[Slice()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)**
+
 The slice() method can be used to create a copy of an array or return a portion of an array. It is important to note that the slice() method does not alter the original array but instead creates a shallow copy.
 
 **`slice()` method can take 2 arguments:**
@@ -161,6 +162,7 @@ console.log(array);
 ```
 
 **[Splice()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/splice)**
+
 The `splice()` method is used to add or remove elements of an existing array and the return value will be the removed items from the array.
 
 **`splice()` method can take n number of arguments:**

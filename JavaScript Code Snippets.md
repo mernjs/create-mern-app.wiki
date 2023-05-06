@@ -130,7 +130,7 @@ console.log(data)
 ```
 
 
-## What's the difference between splice and slice in javascript.
+## What's the difference between slice and splice in javascript.
 
 The slice and splice array methods might seem similar to each other, but there are a few key differences.
 

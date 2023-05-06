@@ -1,5 +1,3 @@
-Code snippets are small blocks of reusable code that you can add to a code file.
-
 ## Super & Super(props)
 
 #### Super(): 
@@ -11,6 +9,7 @@ Used for passing data from one component to another. Props data is read-only, wh
 #### Explanation:
 If we want to use this.props inside the constructor we need to pass it with the super() function. Otherwise, we don’t want to pass props to super() because we see this.Props are available inside the render function
 
+#### Example:
 ```js    
 import React from "react";
 

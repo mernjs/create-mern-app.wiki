@@ -63,5 +63,13 @@ axios.get('https://api.example.com/endpoint')
   .catch(error => {
     console.error(error);
   });
-  
+
 ```
+
+## NodeJS is single threaded OR multi threaded.
+
+Node.js is a single-threaded platform, meaning it has only one thread of execution. However, Node.js is also capable of supporting concurrency through the use of an event loop and non-blocking I/O operations.
+
+The event loop is a mechanism that allows Node.js to handle multiple requests simultaneously by processing them one at a time in a non-blocking manner. When a request comes in, Node.js adds it to the event loop, which then continuously checks for events that are ready to be processed. Each event is processed in turn, and when an I/O operation is encountered, Node.js performs the operation asynchronously and moves on to the next event in the loop.
+
+Because Node.js uses non-blocking I/O operations and asynchronous processing, it can handle a large number of requests with relatively low resource usage. This makes it ideal for building scalable and high-performance applications, such as web servers, that need to handle many concurrent connections. However, it also means that Node.js may not be the best choice for CPU-intensive tasks that require heavy processing power, as those tasks can block the event loop and degrade the overall performance of the application.

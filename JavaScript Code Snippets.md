@@ -215,7 +215,7 @@ console.log(elements.join('-'));
 
 The `export` allow multiple exports in a single file.
 
-***Example**
+**Example**
 
 ```js
 export const MyFunction1 = () => {};
@@ -229,7 +229,7 @@ export const MyFunction3 = () => {};
 
 The `export default` allow only one default export in single file.
 
-***Example**
+**Example**
 
 ```js
 const MyFunction1 = () => {};

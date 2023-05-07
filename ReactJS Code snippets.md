@@ -32,3 +32,34 @@ class MyComponent extends React.Component {
 
 export default MyComponent;
 ```
+
+## How to set default props in React
+
+```js
+import React from 'react';
+
+class CustomButton extends React.Component {
+  render() {
+    return (
+      <button style={{color: this.props.color}}>Hello World</button>
+    );
+  }
+}
+
+// Setting default value for props
+CustomButton.defaultProps = {
+  color: 'blue'
+};
+
+
+export default class App extends React.Component {
+  render() {
+    return (
+      <div>
+        <CustomButton /> {/* props.color will be set to default blue */}
+        <CustomButton color="green"/> {/* props.color set to green */}
+      </div>
+    );
+  }
+}
+```

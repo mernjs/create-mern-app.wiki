@@ -190,6 +190,16 @@ console.log(array);
 // shows [1, 2, 8], original array altered.
 ```
 
+## What is the difference between slice and splice
+
+Some of the major difference in a tabular form
+
+| Slice | Splice |
+|---- | --------- |
+| Doesn't modify the original array(immutable)  | Modifies the original array(mutable) |
+| Returns the subset of original array | Returns the deleted elements as array  |
+| Used to pick the elements from array | Used to insert or delete elements to/from array|
+
 ## Convert array to string using javascript method
 
 **[Join():](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/join)**
@@ -208,16 +218,6 @@ console.log(elements.join(''));
 console.log(elements.join('-'));
 // Expected output: "Fire-Air-Water"
 ```
-
-## What is the difference between slice and splice
-
-Some of the major difference in a tabular form
-
-| Slice | Splice |
-|---- | --------- |
-| Doesn't modify the original array(immutable)  | Modifies the original array(mutable) |
-| Returns the subset of original array | Returns the deleted elements as array  |
-| Used to pick the elements from array | Used to insert or delete elements to/from array|
 
 ## Export vs Default Export in ES6
 

@@ -250,3 +250,49 @@ export const MyFunction2 = () => {};
 
 export const MyFunction3 = () => {};
 ```
+
+## Explain setTimeout & setInterval in javascript.
+
+The `setTimeout()` method is used to call a function after a certain period of time. The `setInterval()` Javascript method is used to call a function repeatedly at a specified interval of time. `setTimeout()` is cancelled by `clearTimeout()` method, and `setInterval()` is cancelled by `clearInterval()`
+
+**[setInterval():](https://developer.mozilla.org/en-US/docs/Web/API/setInterval)**
+
+The `setInterval()` method continues calling the function until `clearInterval()` is called, or the window is closed.
+
+**Parameters**
+
+Func: Required
+
+Delay: Optional
+
+Params: Optional
+
+```js
+const intervalID = setInterval(myCallback, 500, "Parameter 1", "Parameter 2");
+
+function myCallback(a, b) {
+  console.log(a);
+  console.log(b);
+}
+```
+
+**[setTimeout():](https://developer.mozilla.org/en-US/docs/Web/API/settimeout)**
+
+The `setTimeout()` is executed only once.
+
+**Parameters**
+
+Func: Required
+
+Delay: Optional
+
+Params: Optional
+
+```js
+const intervalID = setInterval(myCallback, 500, "Parameter 1", "Parameter 2");
+
+function myCallback(a, b) {
+  console.log(a);
+  console.log(b);
+}
+```

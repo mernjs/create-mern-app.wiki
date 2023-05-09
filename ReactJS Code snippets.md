@@ -1,4 +1,4 @@
-## Super & Super(props)
+## 1. Super & Super(props)
 
 **Super():** 
 
@@ -35,7 +35,7 @@ class MyComponent extends React.Component {
 export default MyComponent;
 ```
 
-## How to set default props in React
+## 2. How to set default props in React
 
 ```js
 import React from 'react';

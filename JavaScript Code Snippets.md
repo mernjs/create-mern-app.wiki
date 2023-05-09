@@ -167,7 +167,7 @@ console.log(array);
 
 **[Splice():](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/splice)**
 
-The `splice()` method is used to add or remove elements of an existing array and the return value will be the removed items from the array.
+The `splice()` method can be used to add or remove elements of an existing array and the return value will be the removed items from the array.
 
 **splice() method can take n number of arguments:**
 
@@ -208,7 +208,7 @@ Some of the major difference in a tabular form
 
 **[Join():](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/join)**
 
-The join() method creates and returns a new string by concatenating all of the elements in an array, separated by commas or a specified separator string. If the array has only one item, then that item will be returned without using the separator.
+The join() method can be used to creates and returns a new string by concatenating all of the elements in an array, separated by commas or a specified separator string. If the array has only one item, then that item will be returned without using the separator.
 
 ```js
 const elements = ['Fire', 'Air', 'Water'];
@@ -241,7 +241,7 @@ export const MyFunction3 = () => {};
 
 **Export Default**
 
-The `export default` allow only one default export in single file.
+The `export default` allow one export default in single file.
 
 **Example**
 
@@ -257,15 +257,13 @@ export const MyFunction3 = () => {};
 
 ## Explain setTimeout & setInterval in javascript.
 
-The `setTimeout()` method is used to call a function after a certain period of time. 
+**[setTimeout():](https://developer.mozilla.org/en-US/docs/Web/API/settimeout)**
 
-The `setInterval()` Javascript method is used to call a function repeatedly at a specified interval of time. 
+The `setTimeout()` method can be used to call a function after a certain period of time. 
 
-`setTimeout()` is cancelled by `clearTimeout()` method, and `setInterval()` is cancelled by `clearInterval()`
+The `setTimeout()` is executed only once.
 
-**[setInterval():](https://developer.mozilla.org/en-US/docs/Web/API/setInterval)**
-
-The `setInterval()` method continues calling the function until `clearInterval()` is called, or the window is closed.
+The `setInterval()` is cancelled by `clearInterval()` method.
 
 **Parameters**
 
@@ -284,9 +282,13 @@ function myCallback(a, b) {
 }
 ```
 
-**[setTimeout():](https://developer.mozilla.org/en-US/docs/Web/API/settimeout)**
+**[setInterval():](https://developer.mozilla.org/en-US/docs/Web/API/setInterval)**
 
-The `setTimeout()` is executed only once.
+The `setInterval()` method can be used to call a function repeatedly at a specified interval of time. 
+
+The `setTimeout()` is cancelled by `clearTimeout()` method.
+
+The `setInterval()` method continues calling the function until `clearInterval()` is called, or the window is closed.
 
 **Parameters**
 

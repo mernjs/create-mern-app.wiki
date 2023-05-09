@@ -10,13 +10,13 @@
 
 Learn all about middleware [click here](https://mindmajix.com/middleware-in-node-js#types-of-node-js-middleware)
 
-## 2. Express.JS middleware or framework
+## 2. ExpressJS is middleware or framework
 
 Express.js is a web application framework for Node.js that provides a set of features and tools for building web applications and APIs.
 
 While middleware is a core concept of Express.js, it is more accurate to describe Express.js as a framework rather than simply middleware. Middleware is a function that sits between a server and a client, processing requests and responses. Express.js provides a set of built-in middleware functions, such as handling HTTP requests and responses, parsing request bodies, and serving static files.
 
-## 3. Express.JS library or framework
+## 3. ExpressJS is library or framework
 
 ExpressJS is a web framework for Node.js. It is often referred to as a "library" because it provides a set of functions and tools that developers can use to build web applications and APIs. However, it is more accurately described as a framework because it provides a complete set of tools and features that are necessary for building web applications, including routing, middleware, templating, error handling, and more.
 

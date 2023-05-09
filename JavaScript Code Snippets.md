@@ -1,4 +1,4 @@
-## Create custom prototype in javascript 
+## 1. Create custom prototype in javascript 
 ```js  
 const users = [{
     id: 1,
@@ -53,7 +53,7 @@ console.log({updatedUsers, userDetails})
 ```
 
 
-## Add custom method in Array.prototype in javascript
+## 2. Add custom method in Array.prototype in javascript
 
 ```js
 const contacts = [
@@ -130,7 +130,7 @@ console.log(data)
 ```
 
 
-## What is the purpose of the array slice and splice in javascript.
+## 3. What is the purpose of the array slice and splice in javascript.
 
 The slice and splice array methods might seem similar to each other, but there are a few key differences.
 
@@ -194,7 +194,7 @@ console.log(array);
 // shows [1, 2, 8], original array altered.
 ```
 
-## What is the difference between slice and splice
+## 4. What is the difference between slice and splice
 
 Some of the major difference in a tabular form
 
@@ -204,7 +204,7 @@ Some of the major difference in a tabular form
 | Returns the subset of original array | Returns the deleted elements as array  |
 | Used to pick the elements from array | Used to insert or delete elements to/from array|
 
-## Convert array to string using javascript method
+## 5. Convert array to string using javascript method
 
 **[Join():](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/join)**
 
@@ -255,7 +255,7 @@ export const MyFunction2 = () => {};
 export const MyFunction3 = () => {};
 ```
 
-## Explain setTimeout & setInterval in javascript.
+## 6. Explain setTimeout & setInterval in javascript.
 
 **[setTimeout():](https://developer.mozilla.org/en-US/docs/Web/API/settimeout)**
 

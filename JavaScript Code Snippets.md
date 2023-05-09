@@ -261,9 +261,9 @@ export const MyFunction3 = () => {};
 
 The `setTimeout()` method can be used to call a function after a certain period of time. 
 
-The `setTimeout()` is executed only once.
+The `setTimeout()` method is executed only once.
 
-The `setInterval()` is cancelled by `clearInterval()` method.
+The `setTimeout()` method is cancelled by `clearTimeout()` method.
 
 **Parameters**
 
@@ -286,9 +286,9 @@ function myCallback(a, b) {
 
 The `setInterval()` method can be used to call a function repeatedly at a specified interval of time. 
 
-The `setTimeout()` is cancelled by `clearTimeout()` method.
+The `setInterval()` method is cancelled by `clearInterval()` method.
 
-The `setInterval()` method continues calling the function until `clearInterval()` is called, or the window is closed.
+The `setInterval()` method is continues calling the function until `clearInterval()` is called, or the window is closed.
 
 **Parameters**
 

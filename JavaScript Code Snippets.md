@@ -140,7 +140,7 @@ The slice() method can be used to create a copy of an array or return a portion 
 
 the slice() method does not alter the original array but instead creates a shallow copy.
 
-**`slice()` method can take 2 arguments:**
+**slice() method can take 2 arguments:**
 
 **Argument 1 :** Required, Start index
 
@@ -169,7 +169,7 @@ console.log(array);
 
 The `splice()` method is used to add or remove elements of an existing array and the return value will be the removed items from the array.
 
-**`splice()` method can take n number of arguments:**
+**splice() method can take n number of arguments:**
 
 **Argument 1 :** Required, Index.
 

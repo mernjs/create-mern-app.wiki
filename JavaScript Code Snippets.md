@@ -137,6 +137,7 @@ The slice and splice array methods might seem similar to each other, but there a
 **[Slice():](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)**
 
 The slice() method can be used to create a copy of an array or return a portion of an array. 
+
 the slice() method does not alter the original array but instead creates a shallow copy.
 
 **`slice()` method can take 2 arguments:**

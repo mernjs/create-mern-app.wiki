@@ -136,13 +136,16 @@ The slice and splice array methods might seem similar to each other, but there a
 
 **[Slice():](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)**
 
-The slice() method can be used to create a copy of an array or return a portion of an array. It is important to note that the slice() method does not alter the original array but instead creates a shallow copy.
+The slice() method can be used to create a copy of an array or return a portion of an array. 
+the slice() method does not alter the original array but instead creates a shallow copy.
 
 **`slice()` method can take 2 arguments:**
 
-**Argument 1 :** Required. An integer that specifies where to start the selection (The first element has an index of 0). Use negative numbers to select from the end of an array.
+**Argument 1 :** Required, Start index
 
-**Argument 2 :** Optional. An integer that specifies where to end the selection. If omitted, all elements from the start position and to the end of the array will be selected. Use negative numbers to select from the end of an array.
+**Argument 2 :** Optional, End index
+
+**Note** Use negative numbers to select from the end of an array.
 
 **Example**
 ```js
@@ -253,7 +256,11 @@ export const MyFunction3 = () => {};
 
 ## Explain setTimeout & setInterval in javascript.
 
-The `setTimeout()` method is used to call a function after a certain period of time. The `setInterval()` Javascript method is used to call a function repeatedly at a specified interval of time. `setTimeout()` is cancelled by `clearTimeout()` method, and `setInterval()` is cancelled by `clearInterval()`
+The `setTimeout()` method is used to call a function after a certain period of time. 
+
+The `setInterval()` Javascript method is used to call a function repeatedly at a specified interval of time. 
+
+`setTimeout()` is cancelled by `clearTimeout()` method, and `setInterval()` is cancelled by `clearInterval()`
 
 **[setInterval():](https://developer.mozilla.org/en-US/docs/Web/API/setInterval)**
 

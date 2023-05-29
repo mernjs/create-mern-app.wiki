@@ -128,11 +128,13 @@ const App = () => {
 
 	return (
 		<div>
-			<button onClick={handleAddData}>Add data to store1</button> <br/>
-			<button onClick={handleGetData}>Get data from store1</button> <br/>
-			<button onClick={handleDeleteData}>Delete data from store1</button> <br/>
+			<button onClick={handleAddData}>Add data to store1</button> <br />
+			<button onClick={handleGetData}>Get data from store1</button> <br />
+			<button onClick={handleDeleteData}>Delete data from store1</button> <br />
 		</div>
 	);
 };
+
+export default App;
 
 ```

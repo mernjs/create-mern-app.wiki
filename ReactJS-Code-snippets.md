@@ -70,8 +70,9 @@ export default class App extends React.Component {
 ## 3 IndexedDB Example
 
 ```js
-
+import React from 'react';
 import { openDB } from 'idb';
+
 const DB_NAME = 'my-db';
 const STORE_NAMES = {
 	store1: 'my-store-1',

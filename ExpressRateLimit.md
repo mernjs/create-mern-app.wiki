@@ -1,7 +1,3 @@
-Sure, here's the improved `README.md` file for the Express rate limit example including the `apiResponse` function.
-
----
-
 # Express Rate Limit Example
 
 This repository demonstrates how to set up rate limiting in an Express application using the `express-rate-limit` library. Additionally, it includes a standardized API response function.

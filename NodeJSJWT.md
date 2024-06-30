@@ -31,9 +31,10 @@ APP_DEBUG=true
 The `signAccessToken` function generates a JWT for a given payload. It returns a promise that resolves with the token or rejects with an error.
 
 ```javascript
+const JWT = require('jsonwebtoken');
+
 const signAccessToken = (payload) => {
     try {
-        const JWT = require('jsonwebtoken');
         return new Promise((resolve, reject) => {
             const options = {
                 expiresIn: process.env.JWT_EXPIRATION,
@@ -59,9 +60,10 @@ const signAccessToken = (payload) => {
 The `verifyAccessToken` function verifies a JWT from the request headers. If valid, it attaches the payload to `req.payload` and calls the next middleware. If invalid, it returns an appropriate response.
 
 ```javascript
+const JWT = require('jsonwebtoken');
+
 const verifyAccessToken = (req, res, next) => {
     try {
-        const JWT = require('jsonwebtoken');
         if (!req.headers['authorization']) return apiResponse(res, 401, 'No Authorization Key Provided', []);
         const token = req.headers['authorization'];
         JWT.verify(token, process.env.JWT_SECRET, (err, payload) => {

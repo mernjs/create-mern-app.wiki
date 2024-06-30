@@ -5,12 +5,12 @@ This repository demonstrates how to generate and verify JSON Web Tokens (JWT) in
 ## Prerequisites
 
 - NodeJS installed on your machine
-- `jsonwebtoken` library installed
+- `express` and `jsonwebtoken` library installed
 
 You can install `jsonwebtoken` using npm:
 
 ```sh
-npm install jsonwebtoken
+npm install express jsonwebtoken
 ```
 
 ## Environment Variables

@@ -21,6 +21,7 @@ Ensure you have the following environment variables set up in your `.env` file:
 JWT_SECRET=your_jwt_secret_key
 JWT_EXPIRATION=your_jwt_expiration_time
 JWT_ISSUER=your_jwt_issuer
+APP_DEBUG=true
 ```
 
 ## JWT Functions
@@ -30,9 +31,9 @@ JWT_ISSUER=your_jwt_issuer
 The `signAccessToken` function generates a JWT for a given payload. It returns a promise that resolves with the token or rejects with an error.
 
 ```javascript
-const JWT = require('jsonwebtoken');
 const signAccessToken = (payload) => {
     try {
+        const JWT = require('jsonwebtoken');
         return new Promise((resolve, reject) => {
             const options = {
                 expiresIn: process.env.JWT_EXPIRATION,
@@ -58,9 +59,9 @@ const signAccessToken = (payload) => {
 The `verifyAccessToken` function verifies a JWT from the request headers. If valid, it attaches the payload to `req.payload` and calls the next middleware. If invalid, it returns an appropriate response.
 
 ```javascript
-const JWT = require('jsonwebtoken');
 const verifyAccessToken = (req, res, next) => {
     try {
+        const JWT = require('jsonwebtoken');
         if (!req.headers['authorization']) return apiResponse(res, 401, 'No Authorization Key Provided', []);
         const token = req.headers['authorization'];
         JWT.verify(token, process.env.JWT_SECRET, (err, payload) => {
@@ -74,6 +75,25 @@ const verifyAccessToken = (req, res, next) => {
 };
 ```
 
+## API Response Function
+
+The `apiResponse` function standardizes the API responses. It handles the response status, message, and data, and can show different messages based on the debug mode.
+
+```javascript
+const apiResponse = (res, status, message, data) => {
+    let newMessage = '';
+    let responseData = data || [];
+
+    if (process.env.APP_DEBUG === 'true') {
+        newMessage = message?.message || message;
+    } else {
+        newMessage = message.message ? 'Something went wrong, please try again later' : message;
+    }
+
+    res.status(status).send({ data: responseData, status: status, message: newMessage });
+};
+```
+
 ## Usage Example
 
 Here is an example of how to use the JWT functions in your application:
@@ -82,19 +102,24 @@ Here is an example of how to use the JWT functions in your application:
 // Assuming you have Express setup
 const express = require('express');
 const app = express();
+const { signAccessToken, verifyAccessToken, apiResponse } = require('./jwtHelper');
 
 app.post('/login', async (req, res) => {
     const payload = { _id: req.body._id }; // Example payload
     try {
         const token = await signAccessToken(payload);
-        res.json({ token });
+        apiResponse(res, 500, "Success", token);
     } catch (error) {
-        res.status(500).json({ error });
+        apiResponse(res, 500, error);
     }
 });
 
 app.get('/protected', verifyAccessToken, (req, res) => {
-    res.json({ message: 'This is a protected route', payload: req.payload });
+    try {
+        return apiResponse(res, 500, "Success", req.payload);
+    } catch (error) {
+        apiResponse(res, 500, error);
+    }
 });
 
 app.listen(3000, () => {
@@ -106,7 +131,3 @@ app.listen(3000, () => {
 
 - Ensure the `JWT_SECRET` is kept secure and not hard-coded in a real application. Use environment variables for storing the secret key.
 - Handle errors appropriately in a production environment, rather than just logging them or returning raw errors.
-
-## License
-
-This project is licensed under the MIT License.

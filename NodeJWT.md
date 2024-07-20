@@ -1,4 +1,4 @@
-# JWT - JWON Web Token
+# JWT - JSON Web Token
 
 ## Table of Contents
 1. [About JWT](#about-jwt)

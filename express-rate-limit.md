@@ -11,31 +11,31 @@
     - [Use Rate Limit](#use-rate-limit)
     - [Complete Code Example](#complete-code-example)
 
-## About Rate Limit
+## 1. About Rate Limit
 
-### What is Rate Limit
+### 1.1 What is Rate Limit
 Rate limiting is a way to control how often a user can make requests to a server. It helps stop misuse, protect against attacks, and make sure resources are used fairly.
 
-### Use Cases of Rate Limit
+### 1.2 Use Cases of Rate Limit
 - **Prevent Abuse**: Stop APIs from being overloaded by too many requests from one user.
 - **Enhance Security**: Reduce the risk of attacks by limiting how many requests an IP address can make.
 - **Resource Management**: Ensure fair use of resources by controlling the rate of requests.
 
-## Implementation of Rate Limit
+## 2. Implementation of Rate Limit
 
-### Setup Fresh NodeJS Project
+### 2.1 Setup Fresh NodeJS Project
 ```sh
 mkdir express-rate-limit-demo
 cd express-rate-limit-demo
 npm init -y
 ```
 
-### Install Packages expressjs, express-rate-limit
+### 2.2 Install Packages expressjs, express-rate-limit
 ```sh
 npm install express express-rate-limit
 ```
 
-### Create Sample Route
+### 2.3 Create Sample Route
 Create a file named `server.js` and add the following code:
 ```javascript
 const express = require('express');
@@ -54,7 +54,7 @@ app.listen(PORT, () => {
 });
 ```
 
-### Use Rate Limit
+### 2.4 Use Rate Limit
 Add rate limiting middleware to the sample route:
 ```javascript
 const rateLimit = require('express-rate-limit');
@@ -70,7 +70,7 @@ const limiter = rateLimit({
 app.use(limiter);
 ```
 
-### Complete Code Example
+### 2.5 Complete Code Example
 Here is the complete code combining all steps:
 ```javascript
 const express = require('express');

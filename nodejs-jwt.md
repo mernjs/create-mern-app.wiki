@@ -11,7 +11,7 @@
     - [Generate JWT Token](#generate-jwt-token)
     - [Verify JWT Token](#verify-jwt-token)
 
-## About JWT
+## 1. About JWT
 
 ### 1.1 What is JWT
 - **Definition**: JSON Web Token (JWT) is a secure way to send information between two parties.
@@ -25,7 +25,7 @@
 - **Authorization**: Defines user roles and permissions.
 - **Information Exchange**: Securely transfers data between parties, ensuring integrity and authenticity.
 
-## Implementation of JWT
+## 2. Implementation of JWT
 
 ### 2.1 Setup Fresh NodeJS Project
 ```sh

@@ -1,38 +1,66 @@
-# NodeJS CORS Example
+# CORS
 
-This repository demonstrates how to configure CORS (Cross-Origin Resource Sharing) in an Express application.
+## Table of Contents
+1. About CORS
+    - What is CORS
+    - Use Cases of CORS
+2. Implementation of CORS
+    - Setup Fresh NodeJS Project
+    - Install Packages expressjs, cors
+    - Create Sample Route
+    - Use CORS 
+    - Complete Code Example
 
-## Prerequisites
+## 1. About CORS
 
-- NodeJS installed on your machine
-- `express` and `cors` libraries installed
+### 1.1 What is CORS
+CORS (Cross-Origin Resource Sharing) is a security feature in browsers. It controls how resources like data and content are requested from different domains. This means it allows or restricts resources on a web page to be accessed from another domain.
 
-You can install the required libraries using npm:
+### 1.2 Use Cases of CORS
+- **Web API Integration**: Allows your web app to connect with APIs hosted on other domains.
+- **Content Sharing**: Lets websites share resources such as images, stylesheets, and scripts from other domains.
+- **Security Control**: Protects resources by specifying which domains are allowed to make requests, preventing unauthorized access.
 
+## 2. Implementation of CORS
+
+### 2.1 Setup Fresh NodeJS Project
+```sh
+mkdir express-cors-demo
+cd express-cors-demo
+npm init -y
+```
+
+### 2.2 Install Packages expressjs, cors
 ```sh
 npm install express cors
 ```
 
-## Environment Variables
+### 2.3 Create Sample Route
+Create a file named `server.js` and add the following code:
+```javascript
+const express = require('express');
 
-Ensure you have the following environment variables set up in your `.env` file:
+const app = express();
+app.use(express.json());
 
-```env
-CORS_ORIGINS=http://example.com,http://another-example.com
-CORS_METHODS=GET,POST,PUT,DELETE
-CORS_CREDENTIALS=true
-CORS_OPTION_STATUS=204
+const PORT = 3000;
+
+app.get('/', (req, res) => {
+    res.send('Welcome to Express CORS Demo');
+});
+
+app.listen(PORT, () => {
+    console.log(`Server running on http://localhost:${PORT}`);
+});
 ```
 
-## CORS Configuration
-
-### Allowed Origin
-
-The `allowedOrigin` function checks if the origin of the request is in the list of allowed domains. If it is, it allows the request; otherwise, it blocks it.
-
+### 2.4 Use CORS
+Add CORS middleware to the sample route:
 ```javascript
+const cors = require('cors');
+
 const allowedOrigin = (origin, callback) => {
-    const allowedDomains = process.env.CORS_ORIGINS.split(',');
+    const allowedDomains = ['http://example.com', 'http://another-example.com'];
     const isOriginAllowed = allowedDomains.some(domain => origin && origin.includes(domain));
     if (!origin || isOriginAllowed) {
         callback(null, true);
@@ -40,39 +68,53 @@ const allowedOrigin = (origin, callback) => {
         const error = new Error('Not allowed by CORS');
         callback(error);
     }
-}
+};
+
+const corsOptions = {
+    origin: allowedOrigin,
+    methods: ['GET', 'POST', 'PUT', 'DELETE'],
+    credentials: true,
+    optionsSuccessStatus: 204
+};
+
+app.use(cors(corsOptions));
 ```
 
-## Usage Example
-
-Here is an example of how to use the CORS configuration in your Express application:
-
+### 2.5 Complete Code Example
+Here is the complete code combining all steps:
 ```javascript
 const express = require('express');
 const cors = require('cors');
-const { allowedOrigin } = require('./utilities');
-const app = express();
 
-const corsOriginOptions = {
-    origin: allowedOrigin,
-    methods: process.env.CORS_METHODS,
-    credentials: process.env.CORS_CREDENTIALS === 'true',
-    optionsSuccessStatus: parseInt(process.env.CORS_OPTION_STATUS, 10)
+const allowedOrigin = (origin, callback) => {
+    const allowedDomains = ['http://example.com', 'http://another-example.com'];
+    const isOriginAllowed = allowedDomains.some(domain => origin && origin.includes(domain));
+    if (!origin || isOriginAllowed) {
+        callback(null, true);
+    } else {
+        const error = new Error('Not allowed by CORS');
+        callback(error);
+    }
 };
 
-app.use(cors(corsOriginOptions));
+const app = express();
+app.use(express.json());
+
+const corsOptions = {
+    origin: allowedOrigin,
+    methods: ['GET', 'POST', 'PUT', 'DELETE'],
+    credentials: true,
+    optionsSuccessStatus: 204
+};
+
+app.use(cors(corsOptions));
 
 app.get('/', (req, res) => {
-    res.send('Welcome to the Express CORS Example!');
+    res.send('Welcome to Express CORS Demo');
 });
 
-app.listen(3000, () => {
-    console.log('Server running on port 3000');
+const PORT = 3000;
+app.listen(PORT, () => {
+    console.log(`Server running on http://localhost:${PORT}`);
 });
 ```
-
-## Notes
-
-- Ensure that `CORS_ORIGINS` is a comma-separated list of allowed domains.
-- Use environment variables to manage configuration settings like allowed origins, methods, credentials, and success status codes.
-- Handle errors appropriately in a production environment, rather than just logging them or returning raw errors.

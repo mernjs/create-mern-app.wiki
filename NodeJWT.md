@@ -41,7 +41,7 @@
     ```
 
 ### 2.3 Create Sample Route
-- Create a file named `server.js` and add the following code:
+Create a file named `server.js` and add the following code:
 ```javascript
 const express = require('express');
 const jwt = require('jsonwebtoken');
@@ -65,7 +65,7 @@ app.listen(APP_PORT, () => {
 ```
 
 ### 2.4 Generate JWT Token
-- Add the following route to generate a JWT token:
+Add the following route to generate a JWT token:
 ```javascript
 const generateToken = (payload) => {
     try {
@@ -89,7 +89,7 @@ app.post('/login', (req, res) => {
 ```
 
 ### 2.5 Verify JWT Token
-- Add a middleware to verify the JWT token:
+Add a middleware to verify the JWT token:
 ```javascript
 const verifyToken = (req, res, next) => {
     try {

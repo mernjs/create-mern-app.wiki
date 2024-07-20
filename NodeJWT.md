@@ -2,14 +2,14 @@
 
 ## Table of Contents
 1. [About JWT](#about-jwt)
-    1.1. [What is JWT](#what-is-jwt)
-    1.2. [Use Cases of JWT](#use-cases-of-jwt)
+    1.1 [What is JWT](#what-is-jwt)
+    1.2 [Use Cases of JWT](#use-cases-of-jwt)
 2. [Implementation of JWT](#implementation-of-jwt)
-    2.1. [Setup Fresh NodeJS Project](#setup-fresh-nodejs-project)
-    2.2. [Install Packages expressjs, jsonwebtoken](#install-packages-expressjs-jsonwebtoken)
-    2.3. [Create Sample Route](#create-sample-route)
-    2.4. [Generate JWT Token](#generate-jwt-token)
-    2.5. [Verify JWT Token](#verify-jwt-token)
+    2.1 [Setup Fresh NodeJS Project](#setup-fresh-nodejs-project)
+    2.2 [Install Packages expressjs, jsonwebtoken](#install-packages-expressjs-jsonwebtoken)
+    2.3 [Create Sample Route](#create-sample-route)
+    2.4 [Generate JWT Token](#generate-jwt-token)
+    2.5 [Verify JWT Token](#verify-jwt-token)
 
 ## About JWT
 
@@ -28,17 +28,16 @@
 ## Implementation of JWT
 
 ### 2.1 Setup Fresh NodeJS Project
-1. **Initialize Project**:
-    ```sh
-    mkdir jwt-demo
-    cd jwt-demo
-    npm init -y
-    ```
+```sh
+mkdir jwt-demo
+cd jwt-demo
+npm init -y
+```
 
 ### 2.2 Install Packages expressjs, jsonwebtoken
-    ```sh
-    npm install express jsonwebtoken
-    ```
+```sh
+npm install express jsonwebtoken
+```
 
 ### 2.3 Create Sample Route
 Create a file named `server.js` and add the following code:
